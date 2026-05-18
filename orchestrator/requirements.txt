@@ -1,0 +1,1 @@
+watchdog\npyyaml\nrequests
